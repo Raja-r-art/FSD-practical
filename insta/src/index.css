@@ -1,0 +1,170 @@
+.sidebar{
+  width: 20%;
+}
+.suggestion{
+  width: 30%;
+   margin-left:450px;
+   height: 2000px;
+   
+}
+.itext{
+  width: 100%;
+  height: 8%;
+ margin-top: 30px;
+}
+.features1{
+ display: flex;
+ flex-direction: column;
+ gap: 25px;
+ font-size:20px ;
+ cursor: pointer;
+ 
+}
+.features2{
+  display: flex;
+ flex-direction: column;
+ gap: 20px;
+ font-size:20px ;
+ margin-top:80px;
+}
+.bi{
+  margin-right: 10px;
+}
+.story {
+  height: 150px;
+  width: 800px;
+  margin-left: 150px;
+  display: flex;
+  align-items: center;
+}
+.profile{
+  height: 50px;
+  width: 50px;
+  border-radius: 500px;
+    object-fit: cover;
+}
+.feed {
+  width: 800px;
+  margin: 0 auto;
+  margin-left: 150px;
+}
+
+.post {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+.bfeed{
+  width: 500px;
+}
+.profilename{
+  margin-top: 15px;
+  margin-left: 10px;
+  
+}
+.bi{
+  font-size: 30px;  
+  margin-right: 8px;
+  
+}
+.posticon{
+  gap: 10px;
+}
+.bi:hover{
+cursor: pointer;
+color: gray;
+}
+.iconscount{
+  margin-left: 10px;
+}
+.myProfile{
+   height: 70px;
+  width: 70px;
+  border-radius: 500px;
+}
+.suggestionname {
+  margin-left: 10px;
+  white-space: nowrap;      
+  overflow: hidden;
+  text-overflow: ellipsis; 
+  max-width: 220px;
+
+}
+.wholeSuggestions {
+  display: grid;
+  grid-template-columns: 1fr 70px; /* left content | fixed button column */
+  align-items: center;
+  margin-left: 150px;
+  margin-top: 20px;
+  width: 420px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.suggestionname {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 240px;
+}
+
+.actionBtn {
+  color: #0095f6;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left; 
+}
+.suggestHeader {
+  display: grid;
+  grid-template-columns: 1fr 70px;
+  margin-left: 150px;
+  margin-top: 20px;
+  width: 420px;
+  align-items: center;
+}
+.story-ring {
+  width: 140px;
+  height: 140px;
+  padding: 5px;
+  border-radius: 50%;
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex-shrink: 0; 
+}
+.story-dp {
+    width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+.story-item {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;
+  width: 140px;
+}
+
+.story-name {
+  margin-top: 6px;
+  font-size: 15px;
+  text-align: center;
+  max-width: 70px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

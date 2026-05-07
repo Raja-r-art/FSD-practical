@@ -1,0 +1,76 @@
+{
+  "feed": [
+    {
+      "id": "201",
+      "userName": "Thiagarajan Kumararaja",
+      "image": "/images/sd.jpg",
+      "profile": "/images/tk.jpg",
+      "caption": "Building my Instagram clone 🚀",
+      "likes": 145,
+      "comments": 18,
+      "createdAt": "1 hour ago"
+    },
+    {
+      "id": "202",
+      "userName": "Vetri Maaran",
+      "image": "/images/vc.jpg",
+      "profile": "/images/vm.jpg",
+      "caption": "Lost in the colors of nature 🌿",
+      "likes": 320,
+      "comments": 41,
+      "createdAt": "6 hours ago"
+    },
+    {
+      "id": "203",
+      "userName": "Lokesh kanagaraj",
+      "image": "/images/coolie.jpg",
+      "profile": "/images/lk.jpg",
+      "caption": "React + coffee = productivity ☕💻",
+      "likes": 275,
+      "comments": 33,
+      "createdAt": "1 day ago"
+    }
+  ],
+  "myProfile": {
+    "userName": "Raja2710",
+    "id": 27,
+    "profile": "/images/myProfilePic.png"
+  },
+  "suggestions": [
+    {
+      "id": "203",
+      "userName": "Lokesh kanagaraj",
+      "profile": "/images/lk.jpg"
+    },
+    {
+      "id": "201",
+      "userName": "Thiagarajan Kumararaja",
+      "profile": "/images/tk.jpg"
+    },
+    {
+      "id": "202",
+      "userName": "Vetri Maaran",
+      "profile": "/images/vm.jpg"
+    }
+  ],
+  "stroies": [
+    {
+      "userName": "Vetri Maaran",
+      "profile": "/images/vm.jpg",
+      "storyimage": "/images/storyvetri.jpg",
+      "id": "1"
+    },
+    {
+      "userName": "Thiagarajan Kumararaja",
+      "profile": "/images/tk.jpg",
+      "storyimage": "/images/storytk.jpg",
+      "id": "2"
+    },
+    {
+      "userName": "Lokesh kanagaraj",
+      "profile": "/images/lk.jpg",
+      "storyimage": "/images/lokistory.webp",
+      "id": "3"
+    }
+  ]
+}
